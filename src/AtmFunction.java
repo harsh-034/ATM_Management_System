@@ -1,4 +1,4 @@
-import java.util.ArrayList;
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class AtmFunction {
@@ -28,11 +28,11 @@ public class AtmFunction {
            int totalBalance = record.getBalance()+addBalance;
            record.setBalance(totalBalance);
 
-       }catch(Exception e){
-           System.out.println("Invalid Input. please enter a Valid Number.");
+       }catch(InputMismatchException e){
+           System.out.println("Invalid Input. please enter a Valid Number."+e.getMessage());
+
        }
     }
-
     //Debit your amount
     public static void debitBalance(){
         try{
@@ -50,7 +50,6 @@ public class AtmFunction {
 
 
     }
-
     //Exit
     public static void exit(){
         System.out.println("Thanks For Visit");
