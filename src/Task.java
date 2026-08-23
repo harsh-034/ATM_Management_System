@@ -1,5 +1,6 @@
 public class Task extends Thread {
     public void run(){
+        System.out.println("<------------------------------Welcome To ATM------------------------------->");
         int choice;
         do{
             AtmFunction.display();

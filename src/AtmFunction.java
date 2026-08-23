@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class AtmFunction {
 
     public static Scanner input = new Scanner(System.in);
-   public static Record record = new Record();
+    public static Record record = new Record();
 
    //display
     public static void display(){
@@ -25,9 +25,12 @@ public class AtmFunction {
        try{
            System.out.println("Enter Your Amount :");
            int addBalance = input.nextInt();
-           int totalBalance = record.getBalance()+addBalance;
-           record.setBalance(totalBalance);
-
+           if(addBalance >= 0) {
+               int totalBalance = record.getBalance() + addBalance;
+               record.setBalance(totalBalance);
+           }else{
+               System.out.println("Invalid Input....?");
+           }
        }catch(InputMismatchException e){
            System.out.println("Invalid Input. please enter a Valid Number."+e.getMessage());
 
