@@ -1,10 +1,8 @@
 public class Main {
     public static void main(String[] args) {
         try {
-
-            Task task = new Task();
-            task.start();
-
+           LoginPage login = new LoginPage();
+           login.start();
         }catch(Exception e){
             System.out.println(e.getMessage());
         }

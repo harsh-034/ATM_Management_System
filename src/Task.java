@@ -1,5 +1,5 @@
-public class Task extends Thread {
-    public void run(){
+public class Task{
+    public static void task(){
         System.out.println("<------------------------------Welcome To ATM------------------------------->");
         int choice;
         do{
